@@ -111,5 +111,5 @@ ai-it-helpdesk-cybersecurity/
 
 ## Author
 
-Your Name  
+Hitesh Patil  
 B.Tech Computer Science | Interested in IT Support, Networking, Linux, Machine Learning and Cybersecurity
